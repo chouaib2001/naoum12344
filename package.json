@@ -1,0 +1,42 @@
+{
+  "name": "chart-analyzer-pro",
+  "version": "1.0.0",
+  "description": "محلل شارتات احترافي بالذكاء الاصطناعي - Professional AI Chart Analyzer",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server --port=8080 --host=localhost",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "surge . --domain your-domain.surge.sh",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "chart-analysis",
+    "ai",
+    "trading",
+    "forex",
+    "candlesticks",
+    "rsi",
+    "technical-analysis",
+    "arabic",
+    "pwa"
+  ],
+  "author": "Chart Analyzer Pro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chart-analyzer-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/chart-analyzer-pro/issues"
+  },
+  "homepage": "https://yourdomain.com",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
